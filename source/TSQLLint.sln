@@ -66,6 +66,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "rules", "rules", "{3C0AF9FF
 		..\documentation\rules\set-quoted-identifier.md = ..\documentation\rules\set-quoted-identifier.md
 		..\documentation\rules\set-transaction-isolation-level.md = ..\documentation\rules\set-transaction-isolation-level.md
 		..\documentation\rules\set-variable.md = ..\documentation\rules\set-variable.md
+		..\documentation\rules\sys-objects.md = ..\documentation\rules\sys-objects.md
 		..\documentation\rules\unicode-string.md = ..\documentation\rules\unicode-string.md
 		..\documentation\rules\update-where.md = ..\documentation\rules\update-where.md
 		..\documentation\rules\upper-lower.md = ..\documentation\rules\upper-lower.md

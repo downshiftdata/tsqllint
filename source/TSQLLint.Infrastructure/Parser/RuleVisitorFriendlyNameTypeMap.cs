@@ -42,6 +42,7 @@ namespace TSQLLint.Infrastructure.Parser
             { "set-quoted-identifier", typeof(SetQuotedIdentifierRule) },
             { "set-transaction-isolation-level", typeof(SetTransactionIsolationLevelRule) },
             { "set-variable", typeof(SetVariableRule) },
+            { "sys-objects", typeof(SysObjectsRule) },
             { "unicode-string", typeof(UnicodeStringRule) },
             { "update-where", typeof(UpdateWhereRule) },
             { "upper-lower", typeof(UpperLowerRule) }

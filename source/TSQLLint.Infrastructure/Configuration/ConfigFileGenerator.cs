@@ -35,6 +35,7 @@ namespace TSQLLint.Infrastructure.Configuration
         ""set-quoted-identifier"": ""error"",
         ""set-transaction-isolation-level"": ""error"",
         ""set-variable"": ""error"",
+        ""sys-objects"": ""off"",
         ""unicode-string"" : ""error"",
         ""update-where"" : ""error"",
         ""upper-lower"": ""error""

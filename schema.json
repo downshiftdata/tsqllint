@@ -101,6 +101,9 @@
         "set-variable": {
           "$ref": "#/definitions/rule"
         },
+        "sys-objects": {
+          "$ref": "#/definitions/rule"
+        },
         "upper-lower": {
           "$ref": "#/definitions/rule"
         },
